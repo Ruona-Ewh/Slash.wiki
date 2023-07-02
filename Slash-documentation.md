@@ -62,7 +62,7 @@ Slash allows you to customize your short URLs.
 
 ## Analytics 
 
-Slash provides an analytic feature to monitor the performance of your short URLs such as the number os visits the URL gets.
+Slash provides an analytic feature to monitor the performance of your short URLs such as the number of visits the URL gets.
 
 
 ## QR Code Generation
