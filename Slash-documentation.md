@@ -3,7 +3,7 @@ Slash is a URL shortening tool designed to simplify links. Slash allows you to c
 ## Table of Contents
 
 1. [Getting Started](#getting-started)
-   - [Installation](#installation))
+   - [Installation](#installation)
 
 2. [Shortening URLs](#shortening-urls)
    - [Generating Short URLs](#generating-short-urls)
