@@ -1,1 +1,1 @@
-Welcome to the Slash wiki!
+Welcome to the Slash Documentation!
