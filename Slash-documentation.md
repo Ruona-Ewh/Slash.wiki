@@ -21,6 +21,8 @@ Slash is a URL shortening tool designed to simplify links. Slash allows you to c
    - [Viewing History](#viewing-history)
    - [Reusing Short URLs](#reusing-short-urls)
 
+7. [Website](#Website)
+
 
 ## Getting Started
 
@@ -89,4 +91,8 @@ Slash keeps a record of all the URLs you have shortened. Access your URL history
 ### Reusing Short URLs
 
 Slash allows you to reuse previously generated short URLs.
+
+
+##Website
+Slash can be accesed via the website: [Slash.me](https://Slashh.me)
 
