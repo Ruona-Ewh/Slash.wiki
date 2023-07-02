@@ -93,6 +93,6 @@ Slash keeps a record of all the URLs you have shortened. Access your URL history
 Slash allows you to reuse previously generated short URLs.
 
 
-##Website
+## Website
 Slash can be accesed via the website: [Slash.me](https://Slashh.me)
 
